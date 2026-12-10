@@ -1,0 +1,21 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+server/.venv/
+server/db.sqlite3
+server/staticfiles/
+
+# Node / Vite
+client/node_modules/
+client/dist/
+npm-debug.log*
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
